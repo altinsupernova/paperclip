@@ -2,6 +2,7 @@ import { useState } from "react";
 import { useMutation, useQuery, useQueryClient } from "@tanstack/react-query";
 import {
   BookOpen,
+  Languages,
   LogOut,
   type LucideIcon,
   Moon,
@@ -18,6 +19,8 @@ import { useSidebar } from "../context/SidebarContext";
 import { useTheme } from "../context/ThemeContext";
 import { Popover, PopoverContent, PopoverTrigger } from "@/components/ui/popover";
 import { Avatar, AvatarFallback, AvatarImage } from "@/components/ui/avatar";
+import { LanguageSwitcher } from "@/components/LanguageSwitcher";
+import { useTranslation } from "@/i18n";
 import { cn } from "../lib/utils";
 
 const PROFILE_SETTINGS_PATH = "/instance/settings/profile";
@@ -110,6 +113,7 @@ export function SidebarAccountMenu({
 }: SidebarAccountMenuProps) {
   const [internalOpen, setInternalOpen] = useState(false);
   const queryClient = useQueryClient();
+  const { t } = useTranslation();
   const { isMobile, setSidebarOpen } = useSidebar();
   const { theme, toggleTheme } = useTheme();
   const open = controlledOpen ?? internalOpen;
@@ -128,10 +132,10 @@ export function SidebarAccountMenu({
     },
   });
 
-  const displayName = session?.user.name?.trim() || "Board";
+  const displayName = session?.user.name?.trim() || t("nav.account.board", { defaultValue: "Board" });
   const secondaryLabel =
-    session?.user.email?.trim() || (deploymentMode === "authenticated" ? "Signed in" : "Local workspace board");
-  const accountBadge = deploymentMode === "authenticated" ? "Account" : "Local";
+    session?.user.email?.trim() || (deploymentMode === "authenticated" ? t("nav.account.signedIn", { defaultValue: "Signed in" }) : t("nav.account.localWorkspaceBoard", { defaultValue: "Local workspace board" }));
+  const accountBadge = deploymentMode === "authenticated" ? t("nav.account.accountBadge", { defaultValue: "Account" }) : t("nav.account.localBadge", { defaultValue: "Local" });
   const initials = deriveInitials(displayName);
   const profileHref = `/u/${deriveUserSlug(session?.user.name, session?.user.email, session?.user.id)}`;
 
@@ -147,7 +151,7 @@ export function SidebarAccountMenu({
           <button
             type="button"
             className="flex w-full items-center gap-2.5 px-3 py-2 text-left text-[13px] font-medium text-foreground/80 transition-colors hover:bg-accent/50 hover:text-foreground"
-            aria-label="Open account menu"
+            aria-label={t("nav.account.openAccountMenu", { defaultValue: "Open account menu" })}
           >
             <Avatar size="sm">
               {session?.user.image ? <AvatarImage src={session.user.image} alt={displayName} /> : null}
@@ -180,50 +184,61 @@ export function SidebarAccountMenu({
                 </div>
                 <p className="truncate text-sm text-muted-foreground">{secondaryLabel}</p>
                 {version ? (
-                  <p className="mt-1 text-xs text-muted-foreground">Paperclip v{version}</p>
+                  <p className="mt-1 text-xs text-muted-foreground">{t("nav.account.paperclipVersion", { defaultValue: "Paperclip v{{version}}", version })}</p>
                 ) : null}
               </div>
             </div>
 
             <div className="mt-4 space-y-1">
               <MenuAction
-                label="View profile"
-                description="Open your activity, task, and usage ledger."
+                label={t("nav.account.viewProfile", { defaultValue: "View profile" })}
+                description={t("nav.account.viewProfileDesc", { defaultValue: "Open your activity, task, and usage ledger." })}
                 icon={UserRound}
                 href={profileHref}
                 onClick={closeNavigationChrome}
               />
               <MenuAction
-                label="Edit profile"
-                description="Update your display name and avatar."
+                label={t("nav.account.editProfile", { defaultValue: "Edit profile" })}
+                description={t("nav.account.editProfileDesc", { defaultValue: "Update your display name and avatar." })}
                 icon={UserRoundPen}
                 href={PROFILE_SETTINGS_PATH}
                 onClick={closeNavigationChrome}
               />
               <MenuAction
-                label="Instance settings"
-                description="Jump back to the last settings page you opened."
+                label={t("nav.account.instanceSettings", { defaultValue: "Instance settings" })}
+                description={t("nav.account.instanceSettingsDesc", { defaultValue: "Jump back to the last settings page you opened." })}
                 icon={Settings}
                 href={instanceSettingsTarget}
                 onClick={closeNavigationChrome}
               />
               <MenuAction
-                label="Documentation"
-                description="Open Paperclip docs in a new tab."
+                label={t("nav.account.documentation", { defaultValue: "Documentation" })}
+                description={t("nav.account.documentationDesc", { defaultValue: "Open Paperclip docs in a new tab." })}
                 icon={BookOpen}
                 href={DOCS_URL}
                 external
                 onClick={() => setOpen(false)}
               />
               <MenuAction
-                label={theme === "dark" ? "Switch to light mode" : "Switch to dark mode"}
-                description="Toggle the app appearance."
+                label={theme === "dark" ? t("nav.account.switchToLightMode", { defaultValue: "Switch to light mode" }) : t("nav.account.switchToDarkMode", { defaultValue: "Switch to dark mode" })}
+                description={t("nav.account.toggleAppearance", { defaultValue: "Toggle the app appearance." })}
                 icon={theme === "dark" ? Sun : Moon}
                 onClick={() => {
                   toggleTheme();
                   setOpen(false);
                 }}
               />
+              <div className="flex items-start gap-3 rounded-xl px-3 py-3">
+                <span className="mt-0.5 rounded-lg border border-border bg-background/70 p-2 text-muted-foreground">
+                  <Languages className="size-4" />
+                </span>
+                <span className="min-w-0 flex-1 space-y-1.5">
+                  <span className="block text-sm font-medium text-foreground">
+                    {t("nav.account.language", { defaultValue: "Language" })}
+                  </span>
+                  <LanguageSwitcher className="w-full" />
+                </span>
+              </div>
               {deploymentMode === "authenticated" ? (
                 <button
                   type="button"
@@ -239,10 +254,10 @@ export function SidebarAccountMenu({
                   </span>
                   <span className="min-w-0 flex-1">
                     <span className="block text-sm font-medium text-foreground">
-                      {signOutMutation.isPending ? "Signing out..." : "Sign out"}
+                      {signOutMutation.isPending ? t("nav.account.signingOut", { defaultValue: "Signing out..." }) : t("nav.account.signOut", { defaultValue: "Sign out" })}
                     </span>
                     <span className="block text-xs text-muted-foreground">
-                      End this browser session.
+                      {t("nav.account.endSession", { defaultValue: "End this browser session." })}
                     </span>
                   </span>
                 </button>
