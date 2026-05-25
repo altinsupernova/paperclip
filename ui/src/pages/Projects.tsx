@@ -13,15 +13,9 @@ import { PageSkeleton } from "../components/PageSkeleton";
 import { formatDate, projectUrl } from "../lib/utils";
 import { Button } from "@/components/ui/button";
 import { ArrowUpDown, Hexagon, Plus } from "lucide-react";
+import { useTranslation } from "@/i18n";
 
 type ProjectSortMode = "name" | "updated" | "targetDate" | "status";
-
-const PROJECT_SORT_LABELS: Record<ProjectSortMode, string> = {
-  name: "Name",
-  updated: "Recently updated",
-  targetDate: "Target date",
-  status: "Status",
-};
 
 const PROJECT_STATUS_RANK: Record<Project["status"], number> = {
   in_progress: 0,
@@ -69,14 +63,22 @@ function sortProjects(projects: Project[], sortMode: ProjectSortMode): Project[]
 }
 
 export function Projects() {
+  const { t } = useTranslation();
   const { selectedCompanyId } = useCompany();
   const { openNewProject } = useDialogActions();
   const { setBreadcrumbs } = useBreadcrumbs();
   const [sortMode, setSortMode] = useState<ProjectSortMode>("name");
 
+  const PROJECT_SORT_LABELS: Record<ProjectSortMode, string> = {
+    name: t("projects.sort.name", { defaultValue: "Name" }),
+    updated: t("projects.sort.updated", { defaultValue: "Recently updated" }),
+    targetDate: t("projects.sort.targetDate", { defaultValue: "Target date" }),
+    status: t("projects.sort.status", { defaultValue: "Status" }),
+  };
+
   useEffect(() => {
-    setBreadcrumbs([{ label: "Projects" }]);
-  }, [setBreadcrumbs]);
+    setBreadcrumbs([{ label: t("projects.breadcrumb", { defaultValue: "Projects" }) }]);
+  }, [setBreadcrumbs, t]);
 
   const { data: allProjects, isLoading, error } = useQuery({
     queryKey: queryKeys.projects.list(selectedCompanyId!),
@@ -93,7 +95,7 @@ export function Projects() {
   );
 
   if (!selectedCompanyId) {
-    return <EmptyState icon={Hexagon} message="Select a company to view projects." />;
+    return <EmptyState icon={Hexagon} message={t("projects.noCompany", { defaultValue: "Select a company to view projects." })} />;
   }
 
   if (isLoading) {
@@ -105,7 +107,7 @@ export function Projects() {
       <div className="flex flex-wrap items-center justify-between gap-3">
         <label className="flex items-center gap-2 text-sm text-muted-foreground">
           <ArrowUpDown className="h-4 w-4" />
-          <span>Sort</span>
+          <span>{t("projects.sort.label", { defaultValue: "Sort" })}</span>
           <select
             className="rounded-md border border-border bg-background px-2.5 py-1.5 text-sm text-foreground outline-none transition-colors hover:bg-accent/50 focus-visible:ring-2 focus-visible:ring-ring"
             value={sortMode}
@@ -120,7 +122,7 @@ export function Projects() {
         </label>
         <Button size="sm" variant="outline" onClick={openNewProject}>
           <Plus className="h-4 w-4 mr-1" />
-          Add Project
+          {t("projects.addProject", { defaultValue: "Add Project" })}
         </Button>
       </div>
 
@@ -129,8 +131,8 @@ export function Projects() {
       {!isLoading && projects.length === 0 && (
         <EmptyState
           icon={Hexagon}
-          message="No projects yet."
-          action="Add Project"
+          message={t("projects.empty.message", { defaultValue: "No projects yet." })}
+          action={t("projects.addProject", { defaultValue: "Add Project" })}
           onAction={openNewProject}
         />
       )}

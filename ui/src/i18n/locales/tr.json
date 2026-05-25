@@ -5,5 +5,1025 @@
       "description": "Bir şirket oluşturarak başlayın.",
       "newCompany": "Yeni Şirket"
     }
+  },
+  "auth": {
+    "loading": "Yükleniyor…",
+    "signInTitle": "Paperclip'e giriş yapın",
+    "signUpTitle": "Paperclip hesabınızı oluşturun",
+    "signInSubtitle": "Bu kuruluma erişmek için e-posta ve parolanızı kullanın.",
+    "signUpSubtitle": "Bu kurulum için bir hesap oluşturun. v1'de e-posta onayı gerekmez.",
+    "name": "Ad",
+    "email": "E-posta",
+    "password": "Parola",
+    "working": "İşleniyor…",
+    "signIn": "Giriş Yap",
+    "createAccount": "Hesap Oluştur",
+    "needAccount": "Hesabınız yok mu?",
+    "haveAccount": "Zaten hesabınız var mı?",
+    "createOne": "Bir tane oluşturun",
+    "signInLink": "Giriş yapın",
+    "authFailed": "Kimlik doğrulama başarısız",
+    "fillRequired": "Lütfen tüm gerekli alanları doldurun."
+  },
+  "settings": {
+    "language": {
+      "title": "Dil",
+      "description": "Paperclip arayüzünde kullanılan dili seçin.",
+      "label": "Dil"
+    }
+  },
+  "agents": {
+    "title": "Ajanlar",
+    "selectCompany": "Ajanları görüntülemek için bir şirket seçin.",
+    "newAgent": "Yeni Ajan",
+    "agentCount": "{{count}} ajan",
+    "noFilterMatch": "Seçili filtreyle eşleşen ajan bulunamadı.",
+    "noHierarchy": "Tanımlı organizasyon hiyerarşisi yok.",
+    "live": "Canlı",
+    "liveRuns": "Canlı ({{count}})",
+    "tabs": {
+      "all": "Tümü",
+      "active": "Aktif",
+      "paused": "Duraklatılmış",
+      "error": "Hata"
+    },
+    "filters": {
+      "label": "Filtreler",
+      "showTerminated": "Sonlandırılanları göster"
+    },
+    "empty": {
+      "message": "Başlamak için ilk ajanınızı oluşturun."
+    }
+  },
+  "agentDetail": {
+    "breadcrumb": {
+      "agents": "Ajanlar",
+      "agent": "Ajan",
+      "runs": "Çalıştırmalar",
+      "run": "Çalıştırma {{id}}",
+      "instructions": "Talimatlar",
+      "configuration": "Yapılandırma",
+      "budget": "Bütçe",
+      "dashboard": "Pano"
+    },
+    "tabs": {
+      "dashboard": "Pano",
+      "instructions": "Talimatlar",
+      "skills": "Beceriler",
+      "configuration": "Yapılandırma",
+      "runs": "Çalıştırmalar",
+      "budget": "Bütçe"
+    },
+    "actions": {
+      "assignTask": "Görev Ata",
+      "duplicateAgent": "Ajanı Çoğalt",
+      "copyAgentId": "Ajan ID'sini Kopyala",
+      "resetSessions": "Oturumları Sıfırla",
+      "terminate": "Sonlandır"
+    },
+    "pendingApproval": {
+      "message": "Bu ajan yönetim kurulu onayı bekliyor ve henüz çalıştırılamaz.",
+      "approve": "Ajanı onayla"
+    },
+    "config": {
+      "save": "Kaydet",
+      "saving": "Kaydediliyor…",
+      "cancel": "İptal",
+      "apiKeys": "API Anahtarları",
+      "configRevisions": "Yapılandırma Revizyonları",
+      "noRevisions": "Henüz yapılandırma revizyonu yok.",
+      "restore": "Geri Yükle",
+      "permissions": "İzinler",
+      "canCreateAgents": "Yeni ajan oluşturabilir",
+      "canCreateAgentsHint": "Bu ajanın yeni ajan oluşturmasına veya işe almasına ve dolaylı olarak görev atamasına izin verir.",
+      "canAssignTasks": "Görev atayabilir"
+    },
+    "dashboard": {
+      "runActivity": "Çalıştırma Aktivitesi",
+      "issuesByPriority": "Önceliğe Göre Konular",
+      "issuesByStatus": "Duruma Göre Konular",
+      "successRate": "Başarı Oranı",
+      "last14Days": "Son 14 gün",
+      "recentIssues": "Son Konular",
+      "seeAll": "Tümünü Gör",
+      "noRecentIssues": "Son konu yok.",
+      "moreIssues": "+{{count}} konu daha",
+      "costs": "Maliyetler"
+    },
+    "costs": {
+      "inputTokens": "Giriş token'ları",
+      "outputTokens": "Çıkış token'ları",
+      "cachedTokens": "Önbellekteki token'lar",
+      "totalCost": "Toplam maliyet",
+      "date": "Tarih",
+      "run": "Çalıştırma",
+      "input": "Giriş",
+      "output": "Çıkış",
+      "cost": "Maliyet"
+    },
+    "instructions": {
+      "localOnly": "Talimat paketleri yalnızca yerel adaptörler için kullanılabilir.",
+      "mode": "Mod",
+      "modeTooltip": "Yönetilen: Paperclip talimat paketini depolar ve sunar. Harici: talimatlarin diskte bulunduğu yolu siz belirtirsiniz.",
+      "rootPath": "Kök yol",
+      "rootPathTooltip": "Talimat paketinin bulunduğu diskteki mutlak dizin. Yönetilen modda bu Paperclip tarafından otomatik olarak ayarlanır.",
+      "entryFile": "Giriş dosyası",
+      "entryFileTooltip": "Ajanın talimatları yüklerken önce okuduğu ana dosya. Varsayılan: AGENTS.md.",
+      "files": "Dosyalar",
+      "createFile": "Oluştur",
+      "deleteFile": "Sil",
+      "confirmDelete": "{{file}} silinsin mi?",
+      "deprecatedVirtualFile": "Kullanımdan kaldırılmış sanal dosya",
+      "fileType": "{{language}} dosyası",
+      "newFile": "Bu pakette yeni dosya"
+    },
+    "skills": {
+      "viewLibrary": "Şirket beceri kütüphanesini görüntüle",
+      "empty": "Önce şirket kütüphanesine beceri ekleyin, ardından buradan ekleyin.",
+      "requiredByPaperclip": "Paperclip tarafından gerekli",
+      "unmanagedSkills": "({{count}}) Kullanıcı tarafından yüklenen, Paperclip tarafından yönetilmeyen beceriler",
+      "missingSkills": "Şirket kütüphanesinde eksik olan talep edilen beceriler",
+      "adapter": "Adaptör",
+      "skillsApplied": "Uygulanan beceriler",
+      "selectedSkills": "Seçilen beceriler"
+    },
+    "runs": {
+      "noRuns": "Henüz çalıştırma yok.",
+      "backToRuns": "Çalıştırmalara dön",
+      "liveRun": "Canlı Çalıştırma",
+      "latestRun": "Son Çalıştırma",
+      "viewDetails": "Ayrıntıları görüntüle",
+      "cancel": "İptal",
+      "cancelling": "İptal ediliyor…",
+      "resume": "Devam Et",
+      "resuming": "Devam ediliyor…",
+      "retry": "Yeniden Dene",
+      "retrying": "Yeniden deneniyor…",
+      "duration": "Süre:",
+      "loginToClaude": "Claude Code'a Giriş Yap",
+      "runningClaudeLogin": "Claude girişi çalıştırılıyor...",
+      "issuesTouched": "Etkilenen Konular ({{count}})",
+      "loadingLogs": "Çalıştırma günlükleri yükleniyor...",
+      "noLogEvents": "Günlük olayı yok.",
+      "transcript": "Transkript ({{count}})",
+      "jumpToLive": "Canlıya atla",
+      "loading": "Yükleniyor...",
+      "loadMoreLog": "Daha fazla günlük yükle",
+      "failureDetails": "Hata ayrıntıları",
+      "events": "Olaylar ({{count}})"
+    },
+    "keys": {
+      "newKeyBanner": "API anahtarı oluşturuldu — şimdi kopyalayın, bir daha gösterilmeyecek.",
+      "dismiss": "Kapat",
+      "createApiKey": "API Anahtarı Oluştur",
+      "apiKeyDescription": "API anahtarları bu ajanın Paperclip sunucusuna yapılan çağrıları doğrulamasını sağlar.",
+      "keyNamePlaceholder": "Anahtar adı (örn. production)",
+      "create": "Oluştur",
+      "loading": "Anahtarlar yükleniyor...",
+      "noActiveKeys": "Aktif API anahtarı yok.",
+      "activeKeys": "Aktif Anahtarlar",
+      "revoke": "İptal Et",
+      "revokedKeys": "İptal Edilmiş Anahtarlar"
+    },
+    "workspace": {
+      "hideLog": "Günlüğü gizle",
+      "showLog": "Günlüğü göster",
+      "loadingLog": "Günlük yükleniyor...",
+      "noLogLines": "Kalıcı günlük satırı yok."
+    }
+  },
+  "dashboard": {
+    "title": "Gösterge Paneli",
+    "empty": {
+      "noCompany": "Paperclip'e hoş geldiniz. Başlamak için ilk şirketinizi ve ajanınızı kurun.",
+      "getStarted": "Başla",
+      "selectCompany": "Gösterge panelini görüntülemek için bir şirket oluşturun veya seçin."
+    },
+    "noAgents": {
+      "message": "Hiç ajanınız yok.",
+      "createLink": "Buradan oluşturun"
+    },
+    "budgetIncidents": {
+      "title_one": "aktif bütçe olayı",
+      "title_other": "aktif bütçe olayı",
+      "agentsPaused": "ajan duraklatıldı",
+      "projectsPaused": "proje duraklatıldı",
+      "pendingApprovals": "bekleyen bütçe onayı",
+      "openBudgets": "Bütçeleri aç"
+    },
+    "metrics": {
+      "agentsEnabled": "Etkin Ajanlar",
+      "running": "çalışıyor",
+      "paused": "duraklatıldı",
+      "errors": "hata",
+      "tasksInProgress": "Devam Eden Görevler",
+      "open": "açık",
+      "blocked": "engelli",
+      "monthSpend": "Aylık Harcama",
+      "budgetUsage": "{{budget}} bütçesinin %{{percent}}'i",
+      "unlimitedBudget": "Sınırsız bütçe",
+      "pendingApprovals": "Bekleyen Onaylar",
+      "budgetOverrides": "Yönetim kurulu incelemesi bekleyen {{count}} bütçe geçersiz kılması",
+      "awaitingBoardReview": "Yönetim kurulu incelemesi bekleniyor"
+    },
+    "charts": {
+      "runActivity": "Çalışma Etkinliği",
+      "issuesByPriority": "Önceliğe Göre Görevler",
+      "issuesByStatus": "Duruma Göre Görevler",
+      "successRate": "Başarı Oranı",
+      "last14Days": "Son 14 gün"
+    },
+    "recentActivity": {
+      "heading": "Son Etkinlik"
+    },
+    "recentTasks": {
+      "heading": "Son Görevler",
+      "empty": "Henüz görev yok."
+    }
+  },
+  "activity": {
+    "title": "Etkinlik",
+    "empty": {
+      "selectCompany": "Etkinliği görüntülemek için bir şirket seçin.",
+      "noActivity": "Henüz etkinlik yok."
+    },
+    "filter": {
+      "placeholder": "Türe göre filtrele",
+      "allTypes": "Tüm türler"
+    }
+  },
+  "goals": {
+    "title": "Hedefler",
+    "empty": {
+      "selectCompany": "Hedefleri görüntülemek için bir şirket seçin.",
+      "noGoals": "Henüz hedef yok."
+    },
+    "action": {
+      "addGoal": "Hedef Ekle",
+      "newGoal": "Yeni Hedef"
+    }
+  },
+  "goalDetail": {
+    "properties": {
+      "showTitle": "Özellikleri göster"
+    },
+    "breadcrumb": {
+      "goals": "Hedefler",
+      "goal": "Hedef"
+    },
+    "description": {
+      "placeholder": "Açıklama ekle..."
+    },
+    "tabs": {
+      "subGoals": "Alt Hedefler ({{count}})",
+      "projects": "Projeler ({{count}})"
+    },
+    "action": {
+      "subGoal": "Alt Hedef"
+    },
+    "empty": {
+      "noSubGoals": "Alt hedef yok.",
+      "noLinkedProjects": "Bağlı proje yok."
+    }
+  },
+  "companies": {
+    "title": "Şirketler",
+    "loading": "Şirketler yükleniyor...",
+    "action": {
+      "newCompany": "Yeni Şirket"
+    },
+    "menu": {
+      "rename": "Yeniden Adlandır",
+      "delete": "Şirketi Sil"
+    },
+    "stats": {
+      "agent": "ajan",
+      "agents": "ajan",
+      "issue": "görev",
+      "issues": "görev",
+      "unlimitedBudget": "Sınırsız bütçe",
+      "created": "{{time}} oluşturuldu"
+    },
+    "deleteConfirm": {
+      "message": "Bu şirket ve tüm verileri silinsin mi? Bu işlem geri alınamaz.",
+      "cancel": "İptal",
+      "delete": "Sil",
+      "deleting": "Siliniyor…"
+    }
+  },
+  "search": {
+    "title": "Ara",
+    "inputPlaceholder": "Görevler, yorumlar, belgeler, ajanlar, projeler arasında ara…",
+    "inputAriaLabel": "Arama sorgusu",
+    "clearAriaLabel": "Aramayı temizle",
+    "initial": {
+      "heading": "Şirket belleğinde aramak için yazmaya başlayın.",
+      "description": "Görevler, yorumlar, plan belgeleri, ajanlar, projeler — tek yüzey, alaka düzeyine göre sıralanmış."
+    },
+    "recentSearches": {
+      "heading": "Son aramalar"
+    },
+    "tips": {
+      "identifierLabel": "Tanımlayıcı arama:",
+      "identifierBody": "yazın",
+      "identifierSuffix": "doğrudan bir göreve gitmek için.",
+      "quotedLabel": "Tırnak içi ifadeler:",
+      "quotedBody": "tam sırayı eşleştirmek için bir ifadeyi tırnak içine alın.",
+      "paletteLabel": "⌘K:",
+      "paletteBody": "komut paletini mevcut sorgunuzla önceden doldurarak yeniden açar."
+    },
+    "error": {
+      "heading": "Arama gerçekleştirilemedi",
+      "serverError": "Sunucu {{status}} döndürdü. Giriş ve filtreleriniz burada durmaktadır, yeniden deneyebilir veya Görevler filtresine dönebilirsiniz.",
+      "requestFailed": "İstek başarısız oldu. Giriş ve filtreleriniz burada durmaktadır, yeniden deneyebilir veya Görevler filtresine dönebilirsiniz.",
+      "retry": "Yeniden Dene",
+      "openIssuesFilter": "Görevler filtre görünümünü aç"
+    },
+    "loading": {
+      "searching": "\"{{query}}\" aranıyor…"
+    },
+    "empty": {
+      "heading": "\"{{query}}\" için sonuç bulunamadı",
+      "description": "{{scope}} içinde eşleşme bulunamadı. Kapsamı genişletmeyi veya sorgunuzu yeniden ifade etmeyi deneyin.",
+      "searchAllScopes": "Tüm kapsamlarda ara",
+      "createIssue": "Bu sorgudan görev oluştur",
+      "openIssuesFilter": "Görevler filtre görünümünü aç",
+      "tip1": "Daha az anahtar kelime veya tek bir belirgin terim deneyin.",
+      "tip2prefix": "Şuna benzer bir tanımlayıcı kısayolu kullanın:",
+      "tip2suffix": ".",
+      "tip3": "Çok sözcüklü ifadeleri tırnak içine alın."
+    },
+    "results": {
+      "oneResult": "1 sonuç · alaka düzeyine göre sıralandı",
+      "manyResults": "{{count}} sonuç · alaka düzeyine göre sıralandı",
+      "updating": "Güncelleniyor…"
+    }
+  },
+  "issues": {
+    "title": "Görevler",
+    "empty": {
+      "selectCompany": "Görevleri görüntülemek için bir şirket seçin."
+    }
+  },
+  "issueDetail": {
+    "toolbar": {
+      "backToInbox": "Gelen kutusuna dön",
+      "archiveFromInbox": "Gelen kutusundan arşivle",
+      "moreActions": "Daha fazla eylem",
+      "moreIssueActions": "Daha fazla görev eylemi"
+    },
+    "actions": {
+      "copyAsMarkdown": "Markdown olarak kopyala",
+      "properties": "Özellikler",
+      "showProperties": "Özellikleri göster",
+      "hideThisIssue": "Bu görevi gizle"
+    },
+    "chat": {
+      "loadEarlierComments": "Önceki yorumları yükle",
+      "loadingEarlierComments": "Önceki yorumlar yükleniyor...",
+      "pauseWork": "Çalışmayı duraklat",
+      "pausing": "Duraklatılıyor..."
+    },
+    "activity": {
+      "costSummary": {
+        "title": "Maliyet Özeti",
+        "noData": "Henüz maliyet verisi yok.",
+        "thisIssue": "Bu görev"
+      }
+    },
+    "tabs": {
+      "chat": "Sohbet",
+      "activity": "Etkinlik",
+      "relatedWork": "İlgili çalışma"
+    },
+    "header": {
+      "noProject": "Proje yok"
+    },
+    "status": {
+      "hidden": "Bu görev gizlenmiş"
+    },
+    "badges": {
+      "live": "Canlı",
+      "productivityReview": "Verimlilik incelemesi",
+      "productivityReviewTitle": "Bu görev bir verimlilik incelemesidir.",
+      "planning": "Planlama",
+      "planningTitle": "Bu görev planlama modunda.",
+      "blockedByParkedWork": "Bekleyen çalışma tarafından engellendi",
+      "blockedByParkedWorkTitle": "Bekleyen çalışma tarafından engellendi — en az bir atanmış engelleyici birikimde ve atananını uyandırmayacak."
+    },
+    "pause": {
+      "pausedByBoard": "Yönetim kurulu tarafından duraklatıldı.",
+      "subtreePauseActive": "Alt ağaç duraklatması etkin.",
+      "issuePauseDescription": "Görev yürütmesi devam edene kadar beklemede. İnsan yorumları atananı triyaj için uyandırabilir.",
+      "subtreePauseDescription": "Kök ve alt düğüm yürütmesi devam edene kadar beklemede. İnsan yorumları atananları triyaj için uyandırabilir.",
+      "resumeWork": "Çalışmayı devam ettir",
+      "resumeSubtree": "Alt ağacı devam ettir",
+      "viewAffected": "Etkilenenleri gör ({{count}})",
+      "pausedByAncestor": "Bu görev şu üst öğe tarafından duraklatıldı:",
+      "resumeFromRoot": "Ertelenen çalışmayı teslim etmek için kök görevden devam edin."
+    },
+    "subtree": {
+      "cancelSubtree": "Alt ağacı iptal et...",
+      "pauseWork": "Çalışmayı duraklat...",
+      "resumeWork": "Çalışmayı devam ettir",
+      "pauseSubtree": "Alt ağacı duraklat...",
+      "cancelSubtreeMenu": "Alt ağacı iptal et...",
+      "restoreSubtree": "Alt ağacı geri yükle..."
+    },
+    "description": {
+      "placeholder": "Açıklama ekle..."
+    },
+    "subIssues": {
+      "heading": "Alt görevler",
+      "newSubIssue": "Yeni Alt Görev"
+    },
+    "attachments": {
+      "heading": "Ekler",
+      "uploading": "Yükleniyor...",
+      "uploadAttachment": "Ek yükle",
+      "upload": "Yükle",
+      "confirmDelete": "Silinsin mi?",
+      "confirmDeleteYes": "Evet",
+      "confirmDeleteNo": "Hayır",
+      "deleteAttachment": "Eki sil"
+    },
+    "treeControl": {
+      "cancelWarning": "Alt ağacı iptal etmek geri alınamaz. Terminal olmayan görevler iptal edildi olarak işaretlenecek ve çalışan veya kuyruktaki işler mümkün olduğunca kesilecek.",
+      "reasonLabel": "Neden (isteğe bağlı)",
+      "reasonPlaceholder": "Bu alt ağaç kontrolünün neden uygulandığını açıklayın...",
+      "wakeAgents": "Etkilenen ajanları uyandır ({{count}})",
+      "noAgentsEligible": "Bu önizlemeden uyandırılabilecek atanmış ajan yok.",
+      "wakeAgentsDescription": "Bu işlem tamamlandıktan sonra atanmış ajanları uyandır.",
+      "cancelConfirm": "{{count}} görevi iptal edeceğimi anlıyorum.",
+      "previewUnavailable": "Önizleme kullanılamıyor.",
+      "retryPreview": "Önizlemeyi yeniden dene",
+      "close": "Kapat",
+      "applying": "Uygulanıyor..."
+    }
+  },
+  "approvals": {
+    "title": "Onaylar",
+    "selectCompany": "Önce bir şirket seçin.",
+    "tabs": {
+      "pending": "Bekleyen",
+      "all": "Tümü"
+    },
+    "empty": {
+      "pending": "Bekleyen onay yok.",
+      "all": "Henüz onay yok."
+    },
+    "error": {
+      "failedToApprove": "Onaylama başarısız",
+      "failedToReject": "Reddetme başarısız"
+    }
+  },
+  "approvalDetail": {
+    "breadcrumb": {
+      "approvals": "Onaylar",
+      "approval": "Onay"
+    },
+    "notFound": "Onay bulunamadı.",
+    "approvedBanner": {
+      "title": "Onay tamamlandı",
+      "description": "İstekte bulunan ajan bu onayı ve ilişkili sorunları incelemesi için bilgilendirildi."
+    },
+    "requestedBy": "Talep eden",
+    "seeFullRequest": "Tam isteği görüntüle",
+    "decisionNote": "Karar notu: {{note}}",
+    "linkedIssues": {
+      "title": "Bağlı Sorunlar",
+      "hint": "Bağlı sorunlar, talep eden ajan takip edip kapatana kadar açık kalır."
+    },
+    "actions": {
+      "approve": "Onayla",
+      "reject": "Reddet",
+      "requestRevision": "Revizyon iste",
+      "markResubmitted": "Yeniden gönderildi olarak işaretle",
+      "deleteConfirm": "Onaylanmayan bu ajan silinsin mi? Bu işlem geri alınamaz.",
+      "deleteDisapprovedAgent": "Onaylanmayan ajanı sil"
+    },
+    "budgetStop": {
+      "hint": "Bu bütçe durdurmasını aşağıdaki bütçe kontrollerinden çözün:"
+    },
+    "resolvedCta": {
+      "reviewLinkedIssues": "Bağlı sorunları incele",
+      "reviewLinkedIssue": "Bağlı sorunu incele",
+      "openHiredAgent": "İşe alınan ajanı aç",
+      "backToApprovals": "Onaylara geri dön"
+    },
+    "comments": {
+      "title": "Yorumlar ({{count}})",
+      "placeholder": "Yorum ekle...",
+      "posting": "Gönderiliyor…",
+      "postComment": "Yorum gönder",
+      "boardAuthor": "Yönetim Kurulu"
+    },
+    "error": {
+      "approveFailed": "Onaylama başarısız",
+      "rejectFailed": "Reddetme başarısız",
+      "revisionFailed": "Revizyon talebi başarısız",
+      "resubmitFailed": "Yeniden gönderme başarısız",
+      "commentFailed": "Yorum gönderilemedi",
+      "deleteFailed": "Silme başarısız"
+    }
+  },
+  "costs": {
+    "title": "Maliyetler",
+    "subtitle": "Çıkarım harcaması, platform ücretleri, krediler ve canlı kota pencereleri.",
+    "selectCompany": "Maliyetleri görüntülemek için bir şirket seçin.",
+    "selectDateRange": "Verileri yüklemek için bir başlangıç ve bitiş tarihi seçin.",
+    "datePicker": {
+      "to": "ile"
+    },
+    "tabs": {
+      "overview": "Genel Bakış",
+      "budgets": "Bütçeler",
+      "providers": "Sağlayıcılar",
+      "billers": "Faturalandırıcılar",
+      "finance": "Finans"
+    },
+    "metrics": {
+      "inferenceSpend": "Çıkarım harcaması",
+      "inferenceSpendSubtitle": "{{tokens}} token istek kapsamlı olaylar genelinde",
+      "budget": "Bütçe",
+      "budgetOpen": "Açık",
+      "budgetIncidentSubtitle": "{{agents}} ajan duraklatıldı · {{projects}} proje duraklatıldı",
+      "budgetSpentOf": "{{budget}} üzerinden {{spent}}",
+      "budgetNoCap": "Aylık limit yapılandırılmamış",
+      "financeNet": "Finans neti",
+      "financeNetSubtitle": "{{debits}} borç · {{credits}} alacak",
+      "financeEvents": "Finans olayları",
+      "financeEventsSubtitle": "Aralıkta {{estimated}} tahmini"
+    },
+    "inferenceLedger": {
+      "title": "Çıkarım defteri",
+      "description": "Seçili dönem için istek kapsamlı çıkarım harcaması.",
+      "budget": "Bütçe {{amount}}",
+      "unlimitedBudget": "Sınırsız bütçe",
+      "usage": "kullanım",
+      "utilization": "Aylık bütçenin {{percent}}% bu aralıkta tüketildi."
+    },
+    "financeLedger": {
+      "title": "Finans defteri",
+      "description": "Tek bir çıkarım isteğiyle eşlenmeyen hesap düzeyindeki ücretler.",
+      "debits": "Borçlar",
+      "debitsSubtitle_one": "Aralıkta toplam {{count}} olay",
+      "debitsSubtitle_other": "Aralıkta toplam {{count}} olay",
+      "credits": "Alacaklar",
+      "creditsSubtitle": "Geri ödemeler, mahsuplar ve kredi iadeleri",
+      "net": "Net",
+      "netSubtitle": "Seçili dönem için borç eksi alacak",
+      "estimated": "Tahmini",
+      "estimatedSubtitle": "Henüz fatura yetkisi olmayan tahmini borçlar"
+    },
+    "byAgent": {
+      "title": "Ajana göre",
+      "description": "Her ajanın seçili dönemde ne kadar tükettiği.",
+      "empty": "Henüz maliyet olayı yok.",
+      "tokensInOut": "giren {{inTokens}} · çıkan {{outTokens}}"
+    },
+    "byProject": {
+      "title": "Projeye göre",
+      "description": "Projeye bağlı sorunlar aracılığıyla atfedilen çalışma maliyetleri.",
+      "empty": "Henüz projeye atfedilen çalışma maliyeti yok.",
+      "unattributed": "Atfedilmemiş"
+    },
+    "financeTimeline": {
+      "empty": "Henüz finans olayı yok. Faturalandırıcı faturaları veya krediler geldiğinde hesap düzeyinde ücretler ekleyin."
+    },
+    "budgets": {
+      "controlPlane": {
+        "title": "Bütçe kontrol düzlemi",
+        "description": "Ajanlar ve projeler için kesin harcama limitleri. Sağlayıcı abonelik kotası ayrı tutulur ve Sağlayıcılar altında görünür."
+      },
+      "activeIncidents": "Aktif olaylar",
+      "activeIncidentsSubtitle": "Açık yumuşak veya sert eşik aşımları",
+      "pendingApprovals": "Bekleyen onaylar",
+      "pendingApprovalsSubtitle": "Yönetim kurulu işlemi bekleyen bütçe geçersiz kılma onayları",
+      "pausedAgents": "Duraklatılan ajanlar",
+      "pausedAgentsSubtitle": "Bütçe tarafından engellenen ajan kalp atışları",
+      "pausedProjects": "Duraklatılan projeler",
+      "pausedProjectsSubtitle": "Bütçe tarafından engellenen proje yürütmesi",
+      "incidents": {
+        "title": "Aktif olaylar",
+        "description": "Bütçeyi artırarak veya kapsamı açıkça duraklatılmış tutarak kesin durmaları burada çözün."
+      },
+      "scope": {
+        "company": {
+          "title": "Şirket bütçeleri",
+          "description": "Şirket genelinde aylık politika."
+        },
+        "agent": {
+          "title": "Ajan bütçeleri",
+          "description": "Bireysel ajanlar için yinelenen aylık harcama politikaları."
+        },
+        "project": {
+          "title": "Proje bütçeleri",
+          "description": "Yürütme bağlantılı projeler için ömür boyu harcama politikaları."
+        }
+      },
+      "noPolicies": "Henüz bütçe politikası yok. Ajan ve proje bütçelerini ayrıntı sayfalarından ayarlayın veya mevcut şirket aylık bütçe kontrolünü kullanın."
+    },
+    "providers": {
+      "allProviders": "Tüm sağlayıcılar",
+      "empty": "Bu dönemde maliyet olayı yok."
+    },
+    "billers": {
+      "allBillers": "Tüm faturalandırıcılar",
+      "empty": "Bu dönemde faturalandırılabilir olay yok."
+    },
+    "finance": {
+      "byBiller": {
+        "title": "Faturalandırıcıya göre",
+        "description": "Hesap düzeyindeki finansal olaylar, ücretlendiren veya kredi veren kişiye göre gruplandırılmış.",
+        "empty": "Henüz finans olayı yok."
+      }
+    }
+  },
+  "routines": {
+    "title": "Rutinler",
+    "subtitle": "Denetlenebilir yürütme sorunlarına dönüşen yinelenen iş tanımları.",
+    "selectCompany": "Rutinleri görüntülemek için bir şirket seçin.",
+    "createRoutine": "Rutin oluştur",
+    "count_one": "{{count}} rutin",
+    "count_other": "{{count}} rutin",
+    "empty": "Henüz rutin yok. İlk yinelenen iş akışını tanımlamak için Rutin oluştur'u kullanın.",
+    "tabs": {
+      "routines": "Rutinler",
+      "recentRuns": "Son Çalışmalar"
+    },
+    "sort": {
+      "title": "Sırala",
+      "updated": "Güncellendi",
+      "created": "Oluşturuldu",
+      "lastRun": "Son çalışma",
+      "titleField": "Başlık",
+      "asc": "Artan",
+      "desc": "Azalan"
+    },
+    "group": {
+      "title": "Grupla",
+      "project": "Proje",
+      "agent": "Ajan",
+      "none": "Yok"
+    },
+    "composer": {
+      "header": "Yeni rutin",
+      "subheader": "Önce yinelenen işi tanımlayın. Varsayılan proje ve ajan, taslak rutinler için isteğe bağlıdır.",
+      "cancel": "İptal",
+      "titlePlaceholder": "Rutin başlığı",
+      "for": "İçin",
+      "in": "içinde",
+      "assigneePlaceholder": "Atanan",
+      "noAssignee": "Atanan yok",
+      "searchAssignees": "Atananları ara...",
+      "noAssigneesFound": "Atanan bulunamadı.",
+      "projectPlaceholder": "Proje",
+      "noProject": "Proje yok",
+      "searchProjects": "Projeleri ara...",
+      "noProjectsFound": "Proje bulunamadı.",
+      "instructionsPlaceholder": "Talimat ekle...",
+      "advancedSettings": {
+        "title": "Gelişmiş teslimat ayarları",
+        "subtitle": "Politika kontrollerini iş tanımının ikincil konumunda tutun."
+      },
+      "concurrency": "Eşzamanlılık",
+      "catchUp": "Telafi",
+      "afterCreationHint": "Oluşturulduktan sonra Paperclip sizi doğrudan tetikleyici kurulumuna götürür. Taslak rutinler, varsayılan bir ajan ekleyene kadar duraklatılmış kalır.",
+      "creating": "Oluşturuluyor..."
+    },
+    "toast": {
+      "created": {
+        "title": "Rutin oluşturuldu",
+        "bodyWithAgent": "Canlı bir iş akışına dönüştürmek için ilk tetikleyiciyi ekleyin.",
+        "bodyWithoutAgent": "Taslak kaydedildi. Otomasyonu etkinleştirmeden önce varsayılan bir ajan ekleyin."
+      },
+      "updateFailed": {
+        "title": "Rutin güncellenemedi",
+        "body": "Paperclip rutini güncelleyemedi."
+      },
+      "runFailed": {
+        "title": "Rutin çalıştırma başarısız",
+        "body": "Paperclip rutin çalıştırmasını başlatamadı."
+      },
+      "defaultAgentRequired": {
+        "title": "Varsayılan ajan gerekli",
+        "body": "Rutin otomasyonunu etkinleştirmeden önce varsayılan bir ajan ayarlayın."
+      }
+    },
+    "error": {
+      "failedToCreate": "Rutin oluşturulamadı",
+      "failedToLoad": "Rutinler yüklenemedi"
+    }
+  },
+  "profile": {
+    "title": "Profil",
+    "subtitle": "Hesabınızın kenar çubuğunda ve diğer yönetim kurulu yüzeylerinde nasıl göründüğünü kontrol edin.",
+    "breadcrumb": {
+      "instanceSettings": "Örnek Ayarları",
+      "profile": "Profil"
+    },
+    "loadingProfile": "Profil yükleniyor...",
+    "changePhoto": "Fotoğrafı değiştir",
+    "uploadPhoto": "Fotoğraf yükle",
+    "remove": "Kaldır",
+    "noEmail": "E-posta yok",
+    "avatarHint": "Yeni bir resim yüklemek için avatara tıklayın.",
+    "uploadHint": {
+      "withCompany": "{{company}} için Paperclip dosya depolama alanında saklandı.",
+      "noCompany": "Paperclip depolama alanına avatar yüklemek için bir şirket seçin."
+    },
+    "displayName": "Görünen ad",
+    "displayNamePlaceholder": "Yönetim Kurulu",
+    "displayNameHint": "Kenar çubuğu hesap alt bilgisinde ve yorum yazarı yüzeylerinde gösterilir.",
+    "email": "E-posta",
+    "emailHint": "E-posta, kimlik doğrulama oturumunuz tarafından yönetilir ve burada salt okunurdur.",
+    "saving": "Kaydediliyor...",
+    "saveProfile": "Profili kaydet",
+    "error": {
+      "failedToUpdate": "Profil güncellenemedi.",
+      "selectCompanyForAvatar": "Profil avatarı yüklemeden önce bir şirket seçin.",
+      "failedToUploadAvatar": "Avatar yüklenemedi.",
+      "failedToRemoveAvatar": "Avatar kaldırılamadı.",
+      "failedToLoad": "Profil yüklenemedi."
+    }
+  },
+  "projects": {
+    "breadcrumb": "Projeler",
+    "noCompany": "Projeleri görüntülemek için bir şirket seçin.",
+    "addProject": "Proje Ekle",
+    "sort": {
+      "label": "Sırala",
+      "name": "Ad",
+      "updated": "Son güncellenen",
+      "targetDate": "Hedef tarihi",
+      "status": "Durum"
+    },
+    "empty": {
+      "message": "Henüz proje yok."
+    }
+  },
+  "workspaces": {
+    "breadcrumb": "Çalışma Alanları",
+    "title": "Çalışma Alanları",
+    "empty": "Henüz çalışma alanı etkinliği yok.",
+    "workspaceCount_one": "{{count}} çalışma alanı",
+    "workspaceCount_other": "{{count}} çalışma alanı"
+  },
+  "projectDetail": {
+    "breadcrumb": {
+      "projects": "Projeler",
+      "project": "Proje"
+    },
+    "colorPicker": {
+      "ariaLabel": "Proje rengini değiştir"
+    },
+    "overview": {
+      "descriptionPlaceholder": "Bir açıklama ekleyin...",
+      "status": "Durum",
+      "targetDate": "Hedef Tarih"
+    },
+    "tabs": {
+      "issues": "Görevler",
+      "overview": "Genel Bakış",
+      "pluginOperations": "Eklenti işlemleri",
+      "workspaces": "Çalışma Alanları",
+      "configuration": "Yapılandırma",
+      "budget": "Bütçe"
+    },
+    "pausedByBudget": "Bütçe limiti nedeniyle duraklatıldı",
+    "managedBy": "{{pluginName}} tarafından yönetiliyor",
+    "workspaces": {
+      "loading": "Çalışma alanları yükleniyor..."
+    },
+    "toast": {
+      "archived": "\"{{name}}\" arşivlendi",
+      "unarchived": "\"{{name}}\" arşivden çıkarıldı",
+      "archiveFailed": "Proje arşivlenemedi",
+      "unarchiveFailed": "Proje arşivden çıkarılamadı"
+    }
+  },
+  "inbox": {
+    "breadcrumb": "Gelen Kutusu",
+    "noCompany": "Gelen kutusunu görüntülemek için bir şirket seçin.",
+    "searchPlaceholder": "Gelen kutusunda ara…",
+    "markAsRead": "Okundu olarak işaretle",
+    "dismissFromInbox": "Gelen kutusundan kaldır",
+    "dismiss": "Kapat",
+    "retry": "Yeniden dene",
+    "retrying": "Yeniden deneniyor…",
+    "approve": "Onayla",
+    "reject": "Reddet",
+    "failedRun": "Başarısız çalıştırma{{agent}}",
+    "requestedBy": "{{name}} tarafından istendi",
+    "updated": "{{time}} güncellendi",
+    "joinRequest": {
+      "requestedFromIp": "{{time}} tarihinde {{ip}} IP'sinden istendi",
+      "adapter": "bağdaştırıcı: {{type}}"
+    },
+    "tabs": {
+      "mine": "Benimkiler",
+      "recent": "Son",
+      "unread": "Okunmamış",
+      "blocked": "Engellenmiş",
+      "all": "Tümü"
+    },
+    "toolbar": {
+      "group": "Grupla",
+      "sort": "Sırala",
+      "enableNesting": "Üst-alt iç içe geçişi etkinleştir",
+      "disableNesting": "Üst-alt iç içe geçişi devre dışı bırak",
+      "chooseColumns": "Hangi gelen kutusu sütunlarının görüneceğini seçin"
+    },
+    "groupBy": {
+      "none": "Yok",
+      "type": "Tür",
+      "assignee": "Atanan",
+      "project": "Proje",
+      "workspace": "Çalışma Alanı"
+    },
+    "category": {
+      "everything": "Tüm kategoriler",
+      "issuesITouched": "Son görevlerim",
+      "joinRequests": "Katılma istekleri",
+      "approvals": "Onaylar",
+      "failedRuns": "Başarısız çalıştırmalar",
+      "alerts": "Uyarılar"
+    },
+    "approvalFilter": {
+      "all": "Tüm onay durumları",
+      "actionable": "İşlem gerekiyor",
+      "resolved": "Çözüldü"
+    },
+    "markAllRead": {
+      "button": "Tümünü okundu olarak işaretle",
+      "marking": "İşaretleniyor…",
+      "dialogTitle": "Tümünü okundu olarak işaretlensin mi?",
+      "dialogDescription": "Bu işlem {{count}} okunmamış {{items}} öğeyi okundu olarak işaretleyecek.",
+      "item": "öğe",
+      "items": "öğe",
+      "cancel": "İptal"
+    },
+    "empty": {
+      "noSearchResults": "Aramanızla eşleşen gelen kutusu öğesi yok.",
+      "mine": "Gelen kutusu boş.",
+      "unread": "Yeni gelen kutusu öğesi yok.",
+      "recent": "Son gelen kutusu öğesi yok.",
+      "filters": "Bu filtrelerle eşleşen gelen kutusu öğesi yok."
+    },
+    "search": {
+      "archived": "Arşivlendi",
+      "otherResults": "Diğer sonuçlar"
+    },
+    "timeline": {
+      "earlier": "Daha Önce"
+    },
+    "alerts": {
+      "heading": "Uyarılar",
+      "agentError": {
+        "single": "ajan hata",
+        "plural": "ajan hata",
+        "suffix": "var"
+      },
+      "budget": {
+        "prefix": "Bütçe bu ay",
+        "suffix": "kullanım oranında"
+      }
+    }
+  },
+  "nav": {
+    "sidebar": {
+      "openSearch": "Aramayı aç",
+      "newIssue": "Yeni Görev",
+      "dashboard": "Kontrol Paneli",
+      "inbox": "Gelen Kutusu",
+      "work": "Çalışma",
+      "issues": "Görevler",
+      "routines": "Rutinler",
+      "goals": "Hedefler",
+      "workspaces": "Çalışma Alanları",
+      "company": "Şirket",
+      "org": "Organizasyon",
+      "skills": "Beceriler",
+      "costs": "Maliyetler",
+      "activity": "Aktivite",
+      "settings": "Ayarlar",
+      "liveCount": "{{count}} canlı",
+      "collapseSection": "{{label}} daralt",
+      "expandSection": "{{label}} genişlet"
+    },
+    "projects": {
+      "projects": "Projeler",
+      "newProject": "Yeni proje",
+      "sectionActions": "Projeler bölümü işlemleri",
+      "browseProjects": "Projelere göz at",
+      "sortLabel": "Proje sıralaması",
+      "sortTop": "En üst",
+      "sortAlphabetical": "Alfabetik",
+      "sortRecent": "Son eklenen",
+      "projectPausedByBudget": "Proje bütçe nedeniyle duraklatıldı"
+    },
+    "agents": {
+      "agents": "Ajanlar",
+      "newAgent": "Yeni ajan",
+      "sectionActions": "Ajanlar bölümü işlemleri",
+      "browseAgents": "Ajanlara göz at",
+      "sortLabel": "Ajan sıralaması",
+      "sortTop": "En üst",
+      "sortAlphabetical": "Alfabetik",
+      "sortRecent": "Son eklenen",
+      "resumeAgent": "Ajanı sürdür",
+      "pauseAgent": "Ajanı duraklat",
+      "updating": "Güncelleniyor...",
+      "budgetPaused": "Bütçe nedeniyle duraklatıldı",
+      "openActionsFor": "{{name}} için işlemleri aç",
+      "editAgent": "Ajanı düzenle",
+      "agentPausedByBudget": "Ajan bütçe nedeniyle duraklatıldı",
+      "agentPausedByBudgetLimits": "Ajan bütçe limitleri nedeniyle duraklatıldı",
+      "agentPaused": "Ajan duraklatıldı",
+      "agentResumed": "Ajan sürdürüldü",
+      "couldNotPauseAgent": "Ajan duraklatılamadı",
+      "couldNotResumeAgent": "Ajan sürdürülemedi"
+    },
+    "companyMenu": {
+      "openWorkspaceSwitcherNamed": "{{name}} çalışma alanı değiştiricisini aç",
+      "openWorkspaceSwitcher": "Çalışma alanı değiştiricisini aç",
+      "selectWorkspace": "Çalışma alanı seç",
+      "switchWorkspace": "Çalışma alanını değiştir",
+      "done": "Bitti",
+      "edit": "Düzenle",
+      "noWorkspaces": "Çalışma alanı yok",
+      "addCompany": "Şirket ekle...",
+      "invitePeopleTo": "{{name}} şirketine kişi davet et",
+      "invitePeople": "Kişi davet et",
+      "companySettings": "Şirket ayarları",
+      "reorder": "{{name}} yeniden sırala"
+    },
+    "account": {
+      "openAccountMenu": "Hesap menüsünü aç",
+      "board": "Pano",
+      "signedIn": "Giriş yapıldı",
+      "localWorkspaceBoard": "Yerel çalışma alanı panosu",
+      "accountBadge": "Hesap",
+      "localBadge": "Yerel",
+      "paperclipVersion": "Paperclip v{{version}}",
+      "viewProfile": "Profili görüntüle",
+      "viewProfileDesc": "Aktivite, görev ve kullanım defterinizi açın.",
+      "editProfile": "Profili düzenle",
+      "editProfileDesc": "Görünen adınızı ve avatarınızı güncelleyin.",
+      "instanceSettings": "Örnek ayarları",
+      "instanceSettingsDesc": "Açtığınız son ayarlar sayfasına geri dönün.",
+      "documentation": "Belgeler",
+      "documentationDesc": "Paperclip belgelerini yeni sekmede açın.",
+      "switchToLightMode": "Açık temaya geç",
+      "switchToDarkMode": "Koyu temaya geç",
+      "toggleAppearance": "Uygulama görünümünü değiştir.",
+      "language": "Dil",
+      "signOut": "Çıkış yap",
+      "signingOut": "Çıkış yapılıyor...",
+      "endSession": "Bu tarayıcı oturumunu sonlandır."
+    },
+    "mobile": {
+      "mobileNavigation": "Mobil gezinti",
+      "home": "Ana Sayfa",
+      "issues": "Görevler",
+      "create": "Oluştur",
+      "agents": "Ajanlar",
+      "inbox": "Gelen Kutusu"
+    },
+    "instance": {
+      "instanceSettings": "Örnek Ayarları",
+      "profile": "Profil",
+      "general": "Genel",
+      "access": "Erişim",
+      "heartbeats": "Nabız Sinyalleri",
+      "experimental": "Deneysel",
+      "plugins": "Eklentiler",
+      "adapters": "Adaptörler"
+    },
+    "companySettings": {
+      "company": "Şirket",
+      "companySettings": "Şirket Ayarları",
+      "general": "Genel",
+      "environments": "Ortamlar",
+      "cloudUpstream": "Bulut kaynağı",
+      "members": "Üyeler",
+      "invites": "Davetler",
+      "secrets": "Gizli anahtarlar"
+    },
+    "layout": {
+      "skipToMainContent": "Ana İçeriğe Geç",
+      "closeSidebar": "Kenar çubuğunu kapat"
+    },
+    "notFound": {
+      "notFound": "Bulunamadı",
+      "companyNotFound": "Şirket bulunamadı",
+      "pageNotFound": "Sayfa bulunamadı",
+      "noCompanyMatchesPrefix": "\"{{prefix}}\" önekiyle eşleşen şirket yok.",
+      "routeDoesNotExist": "Bu rota mevcut değil.",
+      "requestedPath": "İstenen yol:",
+      "openDashboard": "Kontrol panelini aç",
+      "goHome": "Ana sayfaya git"
+    }
   }
 }
